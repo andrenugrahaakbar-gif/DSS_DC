@@ -2,6 +2,9 @@
   command = "pip install -r requirements.txt"
   functions = "functions"
 
+[build.environment]
+  PYTHON_VERSION = "3.12"
+
 [dev]
   command = "python app.py"
   port = 5000
